@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <title>CampusEvent Pro | Scheduler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>CampusEvent Pro</h1>
+            <p>Departmental Event Manager</p>
+        </header>
+
+        <div id="stats" style="margin-bottom: 15px; color: #666; font-weight: bold;">
+             Total Events: <span id="eventCount">0</span>
+        </div>
+
+        <section class="event-form">
+            <input type="text" id="eventTitle" placeholder="Event Title (e.g. Project Defense)">
+            <input type="date" id="eventDate">
+            <button onclick="saveEvent()">Add Event</button>
+        </section>
+
+        <section class="event-display">
+            <h2>Upcoming Events</h2>
+            <div id="eventList"></div> </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
